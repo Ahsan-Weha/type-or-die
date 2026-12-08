@@ -2,6 +2,10 @@
 
 **Type fast. Or get eaten.**
 
+[**▶ Play it now**](https://type-or-die-beige.vercel.app)
+
+![Type or Die gameplay](docs/screenshot.jpg)
+
 A funny, chaotic typing survival arcade game built with Next.js, React, TypeScript, Tailwind CSS, Framer Motion and HTML Canvas. Ridiculous monsters walk toward a tiny panicking human, each carrying a word. Typing that word is the only way to stay alive.
 
 No backend, no accounts, no environment variables. Everything runs in the browser, and records are kept in `localStorage`.
